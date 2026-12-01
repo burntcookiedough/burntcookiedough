@@ -7,7 +7,7 @@
 <a href="https://burntcookiedough.github.io/"><img src="assets/hero.jpg" alt="Anshul Panigrahi. AI engineer: LLM agents, tool use. Problem first. Tool second." width="100%"></a>
 
 <p align="center">
-  <a href="https://burntcookiedough.github.io/"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://drive.google.com/file/d/1iVJAJnojFs2xtPHplfOZ0s6a-u1Kz-KO/view?usp=sharing">Resume</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/anshul-panigrahi22">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:anshulpanigrahi3678@gmail.com">Email</a>
+  <a href="https://burntcookiedough.github.io/"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://drive.google.com/file/d/1jYj4Jr5Iebu0lQab9gjZzimRPiga7NTg/view?usp=sharing">Resume</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/anshul-panigrahi22">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:anshulpanigrahi3678@gmail.com">Email</a>
 </p>
 
 **Open to AI engineering internships** with product teams shipping LLM features, agents and tool use, and the systems that keep them reliable.
@@ -118,7 +118,8 @@ Co-inventor on three published Indian patent applications. Each links to its pag
 **Merged** · [repowise-dev/repowise#5399](https://github.com/repowise-dev/repowise/pull/5399) <sub>(8.1k★, codebase intelligence for AI agents over MCP)</sub>
 With the database configured outside the repo, four incremental loaders still checked for a local file that is absent by design, so every update silently read no stored data. Fixed the check; one regression test per loader fails on main without the fix, and the 738 tests touching these loaders still pass.
 
-**In review** · [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN/pulls?q=is%3Apr+author%3Aburntcookiedough): OCR for scanned pages and images in document RAG ([#456](https://github.com/StarTrail-org/LEANN/pull/456)), an olmOCR-Bench evaluation ([#457](https://github.com/StarTrail-org/LEANN/pull/457)), UTF-8 output in RAG tests ([#460](https://github.com/StarTrail-org/LEANN/pull/460)).
+**Merged** · [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) · 5 PRs <sub>(13.8k★, MLSys 2026 Best Paper, private on-device RAG)</sub>
+OCR for scanned pages and images in document RAG, with base64 figures stripped from OCR text ([#456](https://github.com/StarTrail-org/LEANN/pull/456)); an olmOCR-Bench benchmark scored with its own tests, 85.5% on MinerU's top tier ([#469](https://github.com/StarTrail-org/LEANN/pull/469), from my [#457](https://github.com/StarTrail-org/LEANN/pull/457)); UTF-8 CLI output so the MCP tools work on Windows ([#486](https://github.com/StarTrail-org/LEANN/pull/486)); IVF indexes from folders under 100 chunks ([#487](https://github.com/StarTrail-org/LEANN/pull/487)); UTF-8 in the RAG tests ([#460](https://github.com/StarTrail-org/LEANN/pull/460)).
 
 ---
 
@@ -206,7 +207,7 @@ IBM Building Agents with Agentic AI · NVIDIA DLI Deep Learning · Oracle OCI AI
 
 <sub>The short version of <a href="https://burntcookiedough.github.io/llms.txt">llms.txt</a>, for anyone (or anything) summarising this profile.</sub>
 
-**Anshul Panigrahi**: AI engineer building LLM products and tool-using agents. B.Tech in Information Technology at VIT, graduating 2027. Co-inventor on three published Indian patent applications. AI/ML intern at Brandworks Technologies (2026). Merged contributor to Repowise. Open to AI engineering internships.
+**Anshul Panigrahi**: AI engineer building LLM products and tool-using agents. B.Tech in Information Technology at VIT, graduating 2027. Co-inventor on three published Indian patent applications. AI/ML intern at Brandworks Technologies (2026). Merged contributor to LEANN and Repowise. Open to AI engineering internships.
 
 - Full profile as Markdown: [profile.md](https://burntcookiedough.github.io/profile.md) · JSON Resume: [resume.json](https://burntcookiedough.github.io/resume.json) · Agent map: [llms.txt](https://burntcookiedough.github.io/llms.txt)
 - Live tools: the MCP server above
